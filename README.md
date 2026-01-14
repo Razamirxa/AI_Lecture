@@ -2,19 +2,6 @@
 ## Complete Lecture Content for 1-Hour Class
 ### Prepared for: Raza Ul Mustafa | First Lecture
 
----
-
-# 📋 LECTURE OUTLINE (60 Minutes)
-
-| Time | Topic | Duration |
-|------|-------|----------|
-| 0-5 min | Introduction & Ice Breaker | 5 min |
-| 5-15 min | What is AI? + History | 10 min |
-| 15-25 min | Types of AI | 10 min |
-| 25-35 min | Core Concepts (ML, DL, Neural Networks) | 10 min |
-| 35-45 min | Latest AI Tools & Demo | 10 min |
-| 45-55 min | Applications & Future | 10 min |
-| 55-60 min | Q&A + Summary | 5 min |
 
 ---
 
@@ -31,7 +18,6 @@
 
 # 🎯 SLIDE 2: Ice Breaker Question
 
-### ❓ Quick Question for Students:
 
 > "How many of you have used an AI tool in the last 24 hours?"
 
